@@ -451,6 +451,9 @@ domain("gemini.google.com") {
   }
 }
 @-moz-document domain("gpldl.com") {
+  :root {
+    --font-sans: var(--default-sans-font),var(--default-hindi-font),var(--default-sans)
+  }
   #bbpress-forums,
   #bbpress-forums .reply,
   #main .gform_wrapper .gform_footer input.button,
@@ -537,9 +540,6 @@ domain("gemini.google.com") {
   select,
   textarea {
     font-family: var(--font-sans)
-  }
-  :root {
-    --font-sans: var(--default-sans-font),var(--default-hindi-font),var(--default-sans)
   }
   #main-nav > li > a,
   .widget-title,
@@ -840,6 +840,10 @@ domain("gemini.google.com") {
   }
 }
 @-moz-document domain("w3schools.com") {
+  :root {
+    --font-sans: var(--default-sans-font),var(--default-hindi-font),var(--default-sans);
+    --font-mono: var(--default-mono-font),var(--default-mono)
+  }
   #exercisecontainer .quizoption,
   #getwebsitebtn,
   #pagetop,
@@ -866,10 +870,6 @@ domain("gemini.google.com") {
   select,
   textarea {
     font-family: var(--font-sans)
-  }
-  :root {
-    --font-sans: var(--default-sans-font),var(--default-hindi-font),var(--default-sans);
-    --font-mono: var(--default-mono-font),var(--default-mono)
   }
   .footerlinks_1 {
     padding: 40px
@@ -973,12 +973,6 @@ regexp("^https://(.*)(.test)(.*)") {
   body.wpallimport-plugin {
     font-family: var(--font-sans)
   }
-  #wpo-wcpdf-preview-wrapper .sidebar > .settings-search,
-  #wpo-wcpdf-preview-wrapper .sidebar table.form-table td > *,
-  #wpo-wcpdf-settings .settings_category table.form-table td > *,
-  .wpo_wcpdf-actions {
-    margin-bottom: 0
-  }
   :root {
     --font-sans: var(--default-sans-font),var(--default-hindi-font),var(--default-sans);
     --font-mono: var(--default-mono-font),var(--default-mono)
@@ -1066,7 +1060,8 @@ regexp("^https://(.*)(.test)(.*)") {
   .wpo_wcpdf-actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 4px
+    gap: 4px;
+    margin-bottom: 0
   }
   .wpo_wcpdf_badge {
     margin: 0 .1em;
@@ -1081,6 +1076,11 @@ regexp("^https://(.*)(.test)(.*)") {
   }
   #wpo-wcpdf-preview-wrapper .sidebar {
     flex: 0 0 45%
+  }
+  #wpo-wcpdf-preview-wrapper .sidebar > .settings-search,
+  #wpo-wcpdf-preview-wrapper .sidebar table.form-table td > *,
+  #wpo-wcpdf-settings .settings_category table.form-table td > * {
+    margin-bottom: 0
   }
   #wpo-wcpdf-preview-wrapper .sidebar > .settings-search > input {
     border-radius: 2px
@@ -1237,10 +1237,6 @@ domain("insight.gov.in") {
   }
 }
 @-moz-document domain("nps-proteantech.in") {
-  .CRA-loginForm .shadow-sm,
-  .shadow-element {
-    box-shadow: none
-  }
   .button,
   .footer-text,
   .footer-text a,
@@ -1314,6 +1310,10 @@ domain("insight.gov.in") {
   #gotrust-cookie-banner button,
   #gotrust-cookie-banner div.cookieFooterBanner__HERrd {
     font-family: var(--font-sans)!important
+  }
+  .CRA-loginForm .shadow-sm,
+  .shadow-element {
+    box-shadow: none
   }
   .CRA-loginForm .rounded {
     border-radius: 0
@@ -1411,10 +1411,6 @@ domain("insight.gov.in") {
   nav.navigation .menu-item {
     border-radius: 0
   }
-  .imdbwp,
-  .main-container {
-    max-width: 100%
-  }
   .alert h3,
   .alertxxx h3,
   .search-alert h3,
@@ -1472,6 +1468,10 @@ domain("insight.gov.in") {
   #page .article {
     width: 100%
   }
+  .imdbwp,
+  .main-container {
+    max-width: 100%
+  }
   #header {
     padding: .5rem 0 0;
     float: none
@@ -1492,7 +1492,7 @@ domain("insight.gov.in") {
     padding: 0
   }
   .main-container #page,
-  .postsby+.post-cards {
+  .postsby + .post-cards {
     margin-top: 1rem!important
   }
   #header .logo-wrap {
@@ -1678,12 +1678,6 @@ domain("insight.gov.in") {
     font-weight: 400;
     line-height: 1.5
   }
-  #breadcrumbs,
-  .postsby+p:empty,
-  .single_post .thecategory,
-  .thecontent ~ center {
-    display: none
-  }
   .alertxxx .closebtn:hover {
     background: rgba(0,0,0,.45);
     color: #fff
@@ -1731,6 +1725,12 @@ domain("insight.gov.in") {
   .pagination a {
     margin-bottom: 0!important;
     border-radius: 0!important
+  }
+  #breadcrumbs,
+  .postsby + p:empty,
+  .single_post .thecategory,
+  .thecontent ~ center {
+    display: none
   }
   .single-title {
     font-size: 1.75rem!important;
@@ -1825,12 +1825,6 @@ domain("insight.gov.in") {
 }
 @-moz-document domain("modlist.in"),
 domain("mmodlist.net") {
-  .form-floating > br,
-  a[href*=telegram],
-  a[href*=telegram] ~ br,
-  main > .text-center > p {
-    display: none
-  }
   .badge {
     font-weight: 400
   }
@@ -1843,6 +1837,12 @@ domain("mmodlist.net") {
   form.rounded-3.bg-light {
     border-radius: 0!important
   }
+  .form-floating > br,
+  a[href*=telegram],
+  a[href*=telegram] ~ br,
+  main > .text-center > p {
+    display: none
+  }
   .form-floating > hr {
     margin: .75rem 0;
     background-color: #bbb
@@ -1850,15 +1850,6 @@ domain("mmodlist.net") {
 }
 @-moz-document domain("leechpro.blog"),
 domain("modpro.blog") {
-  body,
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
-    font-family: var(--font-sans)
-  }
   body p:empty,
   div[class*=timed-content-] > p:empty,
   div[class*=timed-content-] > p:empty ~ center,
@@ -1873,6 +1864,15 @@ domain("modpro.blog") {
   ::after,
   ::before {
     box-sizing: border-box
+  }
+  body,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-sans)
   }
   body.custom-background {
     background: #fff
@@ -1997,15 +1997,15 @@ domain("modpro.blog") {
 @-moz-document domain("driveseed.org"),
 domain("video-seed.dev"),
 domain("video-downloads.xyz") {
-  a[href*=telegram],
-  body p:empty {
-    display: none
-  }
   :root {
     --font-sans: var(--default-sans-font),var(--default-hindi-font),var(--default-sans)
   }
   body {
     font-family: var(--font-sans)
+  }
+  a[href*=telegram],
+  body p:empty {
+    display: none
   }
   .btn {
     min-width: 200px!important;
@@ -2531,14 +2531,6 @@ regexp("https:\\/\\/www\\.facebook\\.com\\/reel\\/.*") {
   }
 }
 @-moz-document domain("textfixer.com") {
-  .button,
-  body,
-  input,
-  select,
-  textarea {
-    font-size: 1rem;
-    line-height: 1.5
-  }
   #hdr #menu li,
   #hdr #nav li,
   .button,
@@ -2568,6 +2560,18 @@ regexp("https:\\/\\/www\\.facebook\\.com\\/reel\\/.*") {
   ::before {
     box-sizing: border-box
   }
+  .actbtn,
+  .button,
+  .frmbtn,
+  .rstbtn,
+  .subbtn,
+  body,
+  input,
+  select,
+  textarea {
+    font-size: 1rem;
+    line-height: 1.5
+  }
   .button,
   input,
   select,
@@ -2594,10 +2598,8 @@ regexp("https:\\/\\/www\\.facebook\\.com\\/reel\\/.*") {
     padding: .5rem 1.5rem;
     border: 0;
     border-radius: 0;
-    font-size: 1rem;
     font-weight: 600;
-    letter-spacing: 0;
-    line-height: 1.5
+    letter-spacing: 0
   }
   .adthrive-placeholder-header,
   .adthrive-placeholder-video,
